@@ -1,0 +1,96 @@
+/* General */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f4f4f9;
+  color: #333;
+}
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px 0;
+}
+h1, h2 {
+  margin-bottom: 15px;
+  color: #222;
+}
+.highlight {
+  color: #0077ff;
+  font-weight: bold;
+}
+
+/* Header */
+header {
+  background: #0077ff;
+  color: white;
+  padding: 40px 0;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.intro {
+  flex: 1;
+}
+.profile-img img {
+  width: 200px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+/* Sections */
+section {
+  margin: 40px 0;
+}
+.skills-list {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.skills-list li {
+  background: #0077ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* Contact */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.contact-form button {
+  background: #0077ff;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.contact-form button:hover {
+  background: #005ec4;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #222;
+  color: white;
+}
